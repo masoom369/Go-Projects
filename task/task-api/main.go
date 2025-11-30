@@ -53,6 +53,6 @@ func main() {
 	http.HandleFunc("/tasks", CORSMiddleware(LoggingMiddleware(tasksHandler)))
 	http.HandleFunc("/tasks/", CORSMiddleware(LoggingMiddleware(taskHandler)))
 
-	fmt.Println("Server starting on :8080")
-	log.Fatal(http.ListenAndServe(":8080", nil))
+	fmt.Println("Server starting on :8081")
+	log.Fatal(http.ListenAndServe(":8081", nil))
 }
